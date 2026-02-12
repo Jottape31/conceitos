@@ -1,0 +1,17 @@
+public class Array01 {
+    public static void main(String[] args) {
+        
+        //inicilização de um array
+        int[] numeros = {1,2,3,4,5,6,7,8,9};
+
+        System.out.println("Primeiro elemento: " + numeros[0]);
+        System.out.println("Primeiro elemento: " + numeros[1]);
+        System.out.println("Primeiro elemento: " + numeros[2]);
+
+        // Lendo array com For
+        System.out.println("Todos os itens dentro do array: ");
+        for(int c = 0; c < numeros.length; c++){
+            System.out.println(numeros[c]);
+        }
+    }
+}
